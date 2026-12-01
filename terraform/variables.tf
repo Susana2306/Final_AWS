@@ -51,12 +51,6 @@ variable "task_memory" {
   default     = 512
 }
 
-variable "build_initial_image" {
-  description = "Imagen inicial"
-  type        = bool
-  default     = false
-}
-
 variable "instance_type" {
   description = "t3.small con modo de red bridge"
   type        = string
@@ -64,7 +58,7 @@ variable "instance_type" {
 }
 
 variable "instance_count" {
-  description = "Número fijo de instancias EC2 del clúster (sin autoscaling)"
+  description = "Número fijo de instancias EC2 del clúster"
   type        = number
   default     = 2
 }

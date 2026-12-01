@@ -63,6 +63,5 @@ resource "aws_ecs_service" "app" {
     aws_lb_listener.http,
     aws_autoscaling_group.ecs,
     aws_iam_role_policy_attachment.ecs_task_execution,
-    terraform_data.initial_image,
   ]
 }
